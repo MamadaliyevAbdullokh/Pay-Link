@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="PayLink — qulay to‘lov havolasi">
+  <title>PayLink — Xavfsiz to‘lov</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <nav class="topbar">
+      <a class="brand" href="#" aria-label="PayLink bosh sahifa">
+        <span class="brand-mark">P</span>
+        <span>Pay<span class="brand-light">Link</span></span>
+      </a>
+      <span class="secure">
+        <span class="secure-dot"></span>
+        To‘lov sahifasi
+      </span>
+    </nav>
+
+    <section class="payment-card">
+      <div class="card-top">
+        <div class="eyebrow">SHAXSIY TO‘LOV</div>
+        <div class="payment-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <rect x="2.5" y="5" width="19" height="14" rx="3"></rect>
+            <path d="M3 10h18M7 15h3"></path>
+          </svg>
+        </div>
+      </div>
+
+      <h1>To‘lovni amalga oshirish</h1>
+      <p class="subtitle">
+        Quyidagi summani rasmiy to‘lov xizmati orqali yuboring.
+      </p>
+
+      <div class="amount-panel">
+        <span class="amount-label">TO‘LOV SUMMASI</span>
+        <div class="amount">
+          <span id="amount">100 000</span>
+          <small>UZS</small>
+        </div>
+        <div class="fixed-note">
+          <span class="lock-mini">⌑</span>
+          Belgilangan summa
+        </div>
+      </div>
+
+      <div class="details">
+        <div class="detail-row">
+          <span>Qabul qiluvchi</span>
+          <strong id="recipient">PayLink foydalanuvchisi</strong>
+        </div>
+
+        <div class="detail-row">
+          <span>To‘lov turi</span>
+          <strong>Bir martalik to‘lov</strong>
+        </div>
+
+        <div class="detail-row">
+          <span>To‘lov holati</span>
+          <strong class="status"><i></i> Kutilmoqda</strong>
+        </div>
+
+        <div class="detail-row" id="paymentIdRow" hidden>
+          <span>To‘lov ID</span>
+          <strong id="paymentId"></strong>
+        </div>
+      </div>
+
+      <button class="pay-button" id="payButton" type="button">
+        To‘lovni davom ettirish
+        <span aria-hidden="true">→</span>
+      </button>
+
+      <div class="notice" id="notice" role="status" aria-live="polite">
+        <span class="notice-icon">i</span>
+        <p>
+          <strong>Demo versiya.</strong>
+          Hozircha haqiqiy pul yechilmaydi.
+          Rasmiy to‘lov provayderi ulangandan keyin bu tugma ishlaydi.
+        </p>
+      </div>
+
+      <div class="trust">
+        <span>♧</span>
+        Karta ma’lumotlari ushbu saytga kiritilmaydi
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-brand">PayLink</div>
+      <p>Oddiy va qulay to‘lov havolasi</p>
+      <p class="copyright">
+        © <span id="year"></span> PayLink. Barcha huquqlar himoyalangan.
+      </p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

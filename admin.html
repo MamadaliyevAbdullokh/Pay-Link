@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101827" />
+    <title>PayLink — Admin panel</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <div class="brand">
+          <span class="brand-mark">P</span>
+          <span>Pay<span class="brand-light">Link</span></span>
+        </div>
+
+        <h1>Admin panel</h1>
+        <p class="muted">Yangi to‘lov havolasini yaratish</p>
+
+        <div class="notice">
+          <span class="notice-icon">!</span>
+          <p>
+            Demo panel. Hozircha parol bilan himoyalanmagan va haqiqiy to‘lov
+            qabul qilmaydi.
+          </p>
+        </div>
+
+        <label for="summa">To‘lov summasi (so‘m)</label>
+        <input id="summa" type="number" min="1" placeholder="Masalan: 50000" />
+
+        <label for="recipient">Qabul qiluvchi yoki izoh</label>
+        <input
+          id="recipient"
+          type="text"
+          placeholder="Masalan: Buyurtma uchun"
+        />
+
+        <button class="button" id="createLink" type="button">
+          Havola yaratish
+        </button>
+
+        <label for="generatedLink">Tayyor to‘lov havolasi</label>
+        <input
+          id="generatedLink"
+          type="text"
+          readonly
+          placeholder="Havola shu yerda chiqadi"
+        />
+
+        <button class="button secondary" id="copyLink" type="button">
+          Havolani nusxalash
+        </button>
+
+        <p id="status" class="muted" role="status"></p>
+
+        <a href="index.html">To‘lov sahifasiga qaytish</a>
+      </section>
+    </main>
+
+    <script src="admin.js"></script>
+  </body>
+</html>
